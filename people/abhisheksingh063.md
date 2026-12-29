@@ -3,7 +3,7 @@ github: abhisheksingh063
 name: Abhishek Kumar Singh
 headline: Backend, ML and speech-recognition developer building AI systems
 availability: open-to-offers
-open_to: internship, contract, collaboration
+open_to: contract, collaboration
 work_mode: remote
 location: Chennai, India
 timezone: UTC+5:30
